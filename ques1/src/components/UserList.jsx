@@ -12,9 +12,7 @@ const UserList = ({ users }) => {
             marginBottom: "10px",
             borderRadius: "5px",
             display:"flex",
-            
             justifyContent:"space-between"
-            // flexDirection:"column",
           }}
         >
           <h4>{user.name}</h4>
